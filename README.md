@@ -1,5 +1,6 @@
 # riox2.github.io
 
-Tourist Defender oyununun sitesi. / Website of the game Tourist Defender.
+Oyunların sitesi. / Website of the games.
 
-- Gizlilik politikası / Privacy policy: https://riox2.github.io/gizlilik.html
+- Tourist Defender: https://riox2.github.io/ · Gizlilik / Privacy: https://riox2.github.io/gizlilik.html
+- T-Rex Pop: https://riox2.github.io/t-rex-pop/ · Gizlilik / Privacy: https://riox2.github.io/t-rex-pop/gizlilik.html · Koşullar / Terms: https://riox2.github.io/t-rex-pop/kosullar.html

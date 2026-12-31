@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>T-Rex Pop</title>
+<meta name="description" content="Match 3 dinos and pop them, call in T-Rex and repair your own dino island. A free match-3 game for Android.">
+<meta property="og:title" content="T-Rex Pop">
+<meta property="og:description" content="Match 3 dinos and pop them, call in T-Rex and repair your own dino island.">
+<meta property="og:image" content="https://riox2.github.io/t-rex-pop/one-cikan.jpg">
+<link rel="icon" href="simge.png">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#12401f;color:#fff6e0;font:18px/1.55 "Trebuchet MS",system-ui,sans-serif}
+img{display:block;max-width:100%;height:auto}
+.hero{background:#2f8a2f}
+.hero img{margin:0 auto;width:min(100%,1200px)}
+main{max-width:1200px;margin:0 auto;padding:32px max(5vw,16px) 56px}
+nav{display:flex;gap:8px;justify-content:flex-end}
+nav button{min-height:44px;padding:0 16px;border:2px solid #8a4a1c;border-radius:12px;background:#f9b233;color:#3a1408;font:inherit;font-weight:700;cursor:pointer}
+nav button[aria-pressed=true]{background:#fff6e0}
+button:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.1;margin:20px 0 12px;text-wrap:balance}
+.lead{max-width:60ch;margin:0 0 28px}
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0 0 36px}
+.shots img{border-radius:16px}
+ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px;margin:0;padding:0;list-style:none}
+li{padding-left:20px;position:relative}
+li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;background:#e5332a}
+footer{border-top:4px solid #8a4a1c;background:#3a1408;padding:24px max(5vw,16px);text-align:center}
+footer p{margin:6px 0}
+a{color:#ffd166}
+[lang]:not(html)[hidden]{display:none}
+@media(max-width:640px){.shots{grid-template-columns:repeat(2,minmax(0,1fr))}ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="hero"><img src="one-cikan.jpg" width="1024" height="500" alt="T-Rex Pop: a red T-Rex laughs beside the game's logo, with five small dinos below"></div>
+<main>
+<nav aria-label="Language"><button type="button" data-dil="en" aria-pressed="true">English</button><button type="button" data-dil="tr" aria-pressed="false">Türkçe</button></nav>
+<section lang="en">
+<h1>Line up three dinos and pop them</h1>
+<p class="lead">T-Rex Pop is a colorful match-3 game you play with one finger. Fill the rage bar and T-Rex storms onto the board. Coming soon to Google Play.</p>
+<div class="shots"><img src="ekran/en-1.jpg" width="540" height="960" alt="Special dinos blow up in the middle of the board"><img src="ekran/en-2.jpg" width="540" height="960" alt="T-Rex roars over the board"><img src="ekran/en-3.jpg" width="540" height="960" alt="A boss level against an angry Spinosaurus"><img src="ekran/en-4.jpg" width="540" height="960" alt="Dino homes on the island"></div>
+<ul>
+<li>1000 levels in 10 regions, with a boss every 25 levels</li>
+<li>24 dinos to hatch, each with a name, a sound and a short fact</li>
+<li>An island to repair, daily quests and a weekly event</li>
+<li>No account needed, and you can play offline</li>
+<li>Free to play, with ads and optional purchases</li>
+<li>23 languages</li>
+</ul>
+</section>
+<section lang="tr" hidden>
+<h1>Üç dinozoru yan yana getir ve patlat</h1>
+<p class="lead">T-Rex Pop tek parmakla oynanan renkli bir eşleştirme oyunu. Öfke çubuğunu doldur, T-Rex tahtaya dalsın. Yakında Google Play'de.</p>
+<div class="shots"><img src="ekran/tr-1.jpg" width="540" height="960" loading="lazy" alt="Özel dinozorlar tahtanın ortasında patlıyor"><img src="ekran/tr-2.jpg" width="540" height="960" loading="lazy" alt="T-Rex tahtanın üstünde kükrüyor"><img src="ekran/tr-3.jpg" width="540" height="960" loading="lazy" alt="Kızgın Spinosaurus'a karşı boss bölümü"><img src="ekran/tr-4.jpg" width="540" height="960" loading="lazy" alt="Adadaki dinozor evleri"></div>
+<ul>
+<li>10 bölgede 1000 bölüm, her 25 bölümde bir boss</li>
+<li>Yumurtadan çıkan 24 dinozor, her birinin adı, sesi ve kısa bir bilgisi var</li>
+<li>Onarılacak bir ada, günlük görevler ve haftalık etkinlik</li>
+<li>Hesap gerekmez, internetsiz de oynanır</li>
+<li>Oyun ücretsizdir, reklam ve isteğe bağlı satın alma içerir</li>
+<li>23 dil</li>
+</ul>
+</section>
+</main>
+<footer>
+<p lang="en"><a href="gizlilik.html#en">Privacy policy</a> · <a href="kosullar.html#en">Terms</a> · <a href="mailto:gamediariesop@gmail.com">Contact</a> · <a href="../">Other games</a></p>
+<p lang="tr" hidden><a href="gizlilik.html#tr">Gizlilik politikası</a> · <a href="kosullar.html#tr">Kullanım koşulları</a> · <a href="mailto:gamediariesop@gmail.com">İletişim</a> · <a href="../">Öteki oyunlar</a></p>
+<p>© 2026 Selçuk Türe</p>
+</footer>
+<script>
+{
+  const pick = d => {
+    document.documentElement.lang = d;
+    for (const e of document.querySelectorAll('body [lang]')) e.hidden = e.lang !== d;
+    for (const b of document.querySelectorAll('[data-dil]')) b.setAttribute('aria-pressed', b.dataset.dil === d);
+  };
+  for (const b of document.querySelectorAll('[data-dil]')) b.onclick = () => pick(b.dataset.dil);
+  if ((navigator.language || '').startsWith('tr')) pick('tr');
+}
+</script>
+</body>
+</html>
